@@ -1,0 +1,1154 @@
+Domain,WHOIS_Result,Status
+"125.5.87.86","% [whois.apnic.net]
+% Whois data copyright terms    http://www.apnic.net/db/dbcopyright.html
+
+% Information related to '125.5.87.0 - 125.5.87.255'
+
+% Abuse contact for '125.5.87.0 - 125.5.87.255' is 'abuse@vitrodc.com'
+
+inetnum:        125.5.87.0 - 125.5.87.255
+netname:        Smart-IT
+descr:          Smart IT
+country:        PH
+admin-c:        MC1975-AP
+tech-c:         MC1975-AP
+abuse-c:        AE135-AP
+status:         ASSIGNED NON-PORTABLE
+mnt-by:         MAINT-PH-EPLDT
+mnt-irt:        IRT-EPLDT-PH
+last-modified:  2021-06-30T02:50:38Z
+source:         APNIC
+
+irt:            IRT-EPLDT-PH
+address:        PLDT Building , Pasig City
+e-mail:         nim@vitrodc.com
+abuse-mailbox:  abuse@vitrodc.com
+admin-c:        RM52-AP
+tech-c:         PR143-AP
+auth:           # Filtered
+remarks:        nim@vitrodc.com was validated on 2026-08-11
+remarks:        abuse@vitrodc.com was validated on 2026-11-09
+mnt-by:         MAINT-PH-EPLDT
+last-modified:  2026-11-09T02:05:35Z
+source:         APNIC
+
+role:           ABUSE EPLDTPH
+country:        ZZ
+address:        PLDT Building , Pasig City
+phone:          +000000000
+e-mail:         nim@vitrodc.com
+admin-c:        RM52-AP
+tech-c:         PR143-AP
+nic-hdl:        AE135-AP
+remarks:        Generated from irt object IRT-EPLDT-PH
+remarks:        nim@vitrodc.com was validated on 2026-08-11
+remarks:        abuse@vitrodc.com was validated on 2026-11-09
+abuse-mailbox:  abuse@vitrodc.com
+mnt-by:         APNIC-ABUSE
+last-modified:  2026-11-09T02:07:05Z
+source:         APNIC
+
+person:         Marvin Cabatana
+address:        6799 Ayala Avenue, Makati City, Metro Manila
+country:        PH
+phone:          +639189493959
+e-mail:         MCCabatana@smart.com.ph
+nic-hdl:        MC1975-AP
+mnt-by:         MAINT-PH-EPLDT
+last-modified:  2019-09-30T09:31:11Z
+source:         APNIC
+
+% Information related to '125.5.87.0/24AS7629'
+
+route:          125.5.87.0/24
+origin:         AS7629
+descr:          ePLDT Inc.
+                5F L. V Locsin Bldg.  Ayala Avenue
+                corner Makati Avenue
+mnt-by:         MAINT-PH-EPLDT
+last-modified:  2019-09-30T09:22:25Z
+source:         APNIC
+
+% This query was served by the APNIC Whois Service version 1.88.53 (WHOIS-JP1)","SUCCESS"
+"128.65.223.48","
+#
+# ARIN WHOIS data and services are subject to the Terms of Use
+# available at: https://www.arin.net/resources/registry/whois/tou/
+#
+# If you see inaccuracies in the results, please report at
+# https://www.arin.net/resources/registry/whois/inaccuracy_reporting/
+#
+# Copyright 1997-2026, American Registry for Internet Numbers, Ltd.
+#
+
+
+NetRange:       128.65.0.0 - 128.65.255.255
+CIDR:           128.65.0.0/16
+NetName:        RIPE-ERX-128-65-0-0
+NetHandle:      NET-128-65-0-0-1
+Parent:         NET128 (NET-128-0-0-0-0)
+NetType:        Early Registrations, Transferred to RIPE NCC
+OriginAS:       
+Organization:   RIPE Network Coordination Centre (RIPE)
+RegDate:        2010-11-03
+Updated:        2025-02-10
+Comment:        These addresses have been further assigned to users in the RIPE NCC region. Please note that the organization and point of contact details listed below are those of the RIPE NCC not the current address holder. ** You can find user contact information for the current address holder in the RIPE database at http://www.ripe.net/whois.
+Ref:            https://rdap.arin.net/registry/ip/128.65.0.0
+
+ResourceLink:  https://apps.db.ripe.net/db-web-ui/query
+ResourceLink:  whois.ripe.net
+
+
+OrgName:        RIPE Network Coordination Centre
+OrgId:          RIPE
+Address:        P.O. Box 10096
+City:           Amsterdam
+StateProv:      
+PostalCode:     1001EB
+Country:        NL
+RegDate:        
+Updated:        2013-07-29
+Ref:            https://rdap.arin.net/registry/entity/RIPE
+
+ReferralServer:  whois.ripe.net
+ResourceLink:  https://apps.db.ripe.net/db-web-ui/query
+
+OrgTechHandle: RNO29-ARIN
+OrgTechName:   RIPE NCC Operations
+OrgTechPhone:  +31 20 535 4444 
+OrgTechEmail:  hostmaster@ripe.net
+OrgTechRef:    https://rdap.arin.net/registry/entity/RNO29-ARIN
+
+OrgAbuseHandle: ABUSE3850-ARIN
+OrgAbuseName:   Abuse Contact
+OrgAbusePhone:  +31205354444 
+OrgAbuseEmail:  abuse@ripe.net
+OrgAbuseRef:    https://rdap.arin.net/registry/entity/ABUSE3850-ARIN
+
+
+#
+# ARIN WHOIS data and services are subject to the Terms of Use
+# available at: https://www.arin.net/resources/registry/whois/tou/
+#
+# If you see inaccuracies in the results, please report at
+# https://www.arin.net/resources/registry/whois/inaccuracy_reporting/
+#
+# Copyright 1997-2026, American Registry for Internet Numbers, Ltd.
+#
+
+
+
+Found a referral to whois.ripe.net.
+
+% This is the RIPE Database query service.
+% The objects are in RPSL format.
+%
+% The RIPE Database is subject to Terms and Conditions.
+% See https://docs.db.ripe.net/terms-conditions.html
+
+% Note: this output has been filtered.
+%       To receive output for a database update, use the ""-B"" flag.
+
+% Information related to '128.65.208.0 - 128.65.223.255'
+
+% Abuse contact for '128.65.208.0 - 128.65.223.255' is 'abuse@link11.de'
+
+inetnum:        128.65.208.0 - 128.65.223.255
+netname:        DE-LINK11-20111007
+country:        DE
+org:            ORG-LG10-RIPE
+admin-c:        JPJ-RIPE
+admin-c:        KADE-RIPE
+tech-c:         LINK11-RIPE
+status:         ALLOCATED PA
+mnt-by:         RIPE-NCC-HM-MNT
+mnt-by:         LINK11-MNT
+mnt-domains:    LINK11-MNT
+mnt-routes:     LINK11-MNT
+created:        2011-10-07T11:59:31Z
+last-modified:  2016-09-22T10:13:55Z
+source:         RIPE # Filtered
+
+organisation:   ORG-LG10-RIPE
+org-name:       Link11 GmbH
+country:        DE
+reg-nr:         District court Frankfurt am Main HRB 106307
+org-type:       LIR
+address:        Lindleystrasse 12
+address:        60314
+address:        Frankfurt
+address:        GERMANY
+phone:          +4969264929777
+fax-no:         +4969264929792
+admin-c:        KADE-RIPE
+admin-c:        JPJ-RIPE
+mnt-ref:        LINK11-MNT
+mnt-ref:        RIPE-NCC-HM-MNT
+mnt-by:         RIPE-NCC-HM-MNT
+mnt-by:         LINK11-MNT
+abuse-c:        LGAM1-RIPE
+created:        2005-08-10T09:23:02Z
+last-modified:  2026-05-13T07:25:15Z
+source:         RIPE # Filtered
+
+role:           Link11 GmbH Hostmaster
+address:        Link11 GmbH
+                Lindleystrasse 12
+                60314 Frankfurt
+                Germany
+phone:          +49-69-264929777
+fax-no:         +49-69-264929792
+abuse-mailbox:  abuse@link11.de
+admin-c:        KADE-RIPE
+admin-c:        JPJ-RIPE
+tech-c:         KADE-RIPE
+nic-hdl:        LINK11-RIPE
+mnt-by:         LINK11-MNT
+created:        2006-02-07T13:54:06Z
+last-modified:  2016-11-17T14:07:42Z
+source:         RIPE # Filtered
+
+person:         Jens - Philipp Jung
+address:        Lindleystrasse 12
+                60314 Frankfurt
+                Germany
+phone:          +49-69-264929777
+fax-no:         +49-69-264929792
+nic-hdl:        JPJ-RIPE
+mnt-by:         LINK11-MNT
+created:        2004-11-26T01:45:45Z
+last-modified:  2016-11-17T14:09:55Z
+source:         RIPE # Filtered
+
+person:         Karsten Desler
+address:        Lindleystrasse 12
+                60314 Frankfurt
+                Germany
+phone:          +49-69-264929777
+fax-no:         +49-69-264929792
+nic-hdl:        KADE-RIPE
+mnt-by:         LINK11-MNT
+created:        2004-11-23T15:56:04Z
+last-modified:  2018-10-07T09:23:05Z
+source:         RIPE # Filtered
+
+% Information related to '128.65.208.0/20AS34309'
+
+route:          128.65.208.0/20
+descr:          IP Routing via link11.de
+origin:         AS34309
+mnt-by:         LINK11-MNT
+created:        2011-10-07T13:30:37Z
+last-modified:  2011-10-07T13:30:37Z
+source:         RIPE
+
+% This query was served by the RIPE Database Query Service version 1.125.2 (ABERDEEN)","SUCCESS"
+"23.239.206.203","
+#
+# ARIN WHOIS data and services are subject to the Terms of Use
+# available at: https://www.arin.net/resources/registry/whois/tou/
+#
+# If you see inaccuracies in the results, please report at
+# https://www.arin.net/resources/registry/whois/inaccuracy_reporting/
+#
+# Copyright 1997-2026, American Registry for Internet Numbers, Ltd.
+#
+
+
+NetRange:       23.239.192.0 - 23.239.223.255
+CIDR:           23.239.192.0/19
+NetName:        NET-WEHOST-8
+NetHandle:      NET-23-239-192-0-1
+Parent:         NET23 (NET-23-0-0-0-0)
+NetType:        Direct Allocation
+OriginAS:       
+Organization:   Handy Networks, LLC (WEHOST-1)
+RegDate:        2013-11-04
+Updated:        2013-11-04
+Ref:            https://rdap.arin.net/registry/ip/23.239.192.0
+
+
+OrgName:        Handy Networks, LLC
+OrgId:          WEHOST-1
+Address:        6734 Jamestown Dr
+City:           Alpharetta
+StateProv:      GA
+PostalCode:     30005
+Country:        US
+RegDate:        2002-04-17
+Updated:        2026-09-01
+Comment:        Geofeed https://geofeed.wehostwebsites.com/geofeed.txt
+Ref:            https://rdap.arin.net/registry/entity/WEHOST-1
+
+ReferralServer:  rwhois://rwhois.wehostwebsites.com:4321
+
+OrgNOCHandle: ZZ4166-ARIN
+OrgNOCName:   operations, network 
+OrgNOCPhone:  +1-470-579-5357 
+OrgNOCEmail:  noc@wehostwebsites.com
+OrgNOCRef:    https://rdap.arin.net/registry/entity/ZZ4166-ARIN
+
+OrgAbuseHandle: ABUSE1191-ARIN
+OrgAbuseName:   Abuse Department
+OrgAbusePhone:  +1-303-414-6910 
+OrgAbuseEmail:  abuse@wehostwebsites.com
+OrgAbuseRef:    https://rdap.arin.net/registry/entity/ABUSE1191-ARIN
+
+OrgTechHandle: ZZ4166-ARIN
+OrgTechName:   operations, network 
+OrgTechPhone:  +1-470-579-5357 
+OrgTechEmail:  noc@wehostwebsites.com
+OrgTechRef:    https://rdap.arin.net/registry/entity/ZZ4166-ARIN
+
+
+#
+# ARIN WHOIS data and services are subject to the Terms of Use
+# available at: https://www.arin.net/resources/registry/whois/tou/
+#
+# If you see inaccuracies in the results, please report at
+# https://www.arin.net/resources/registry/whois/inaccuracy_reporting/
+#
+# Copyright 1997-2026, American Registry for Internet Numbers, Ltd.
+#
+
+
+
+Found a referral to rwhois.wehostwebsites.com:4321.
+
+%rwhois V-1.5:003fff:00 rwhois.wehostwebsites.com (by Network Solutions, Inc. V-1.5.9.6)
+network:Class-Name:network
+network:ID:NETBLK-WEHOSTWEBSITES.23.239.206.192/27
+network:Auth-Area:23.239.192.0/19
+network:Network-Name:WEHOSTWEBSITES-23.239.206.192/27
+network:IP-Network:23.239.206.192/27
+network:Org-Name:Softsys Hosting USA, Inc
+network:Street-Address:924 US Rte 9 Suite 300
+network:City:South Amboy
+network:State:NJ
+network:Postal-Code:08879
+network:Country-Code:US
+network:Tech-Contact;I:WEHOST-1
+network:Updated:20261223
+network:Updated-By:noc@wehostwebsites.com
+
+%ok","SUCCESS"
+"208.98.35.238","
+#
+# ARIN WHOIS data and services are subject to the Terms of Use
+# available at: https://www.arin.net/resources/registry/whois/tou/
+#
+# If you see inaccuracies in the results, please report at
+# https://www.arin.net/resources/registry/whois/inaccuracy_reporting/
+#
+# Copyright 1997-2026, American Registry for Internet Numbers, Ltd.
+#
+
+
+
+# start
+
+NetRange:       208.98.0.0 - 208.98.63.255
+CIDR:           208.98.0.0/18
+NetName:        SHARKTECH-INC
+NetHandle:      NET-208-98-0-0-1
+Parent:         NET208 (NET-208-0-0-0-0)
+NetType:        Direct Allocation
+OriginAS:       
+Organization:   Sharktech (SHARK-7)
+RegDate:        2006-01-23
+Updated:        2014-01-22
+Ref:            https://rdap.arin.net/registry/ip/208.98.0.0
+
+
+OrgName:        Sharktech
+OrgId:          SHARK-7
+Address:        8560 S. Eastern Ave Suite 210
+City:           Las Vegas
+StateProv:      NV
+PostalCode:     89120
+Country:        US
+RegDate:        2012-01-20
+Updated:        2024-11-25
+Comment:        FOR ABUSE RELATED QUESTIONS PLEASE EMAIL ABUSE AT SHARKTECH.NET
+Ref:            https://rdap.arin.net/registry/entity/SHARK-7
+
+ReferralServer:  rwhois://rwhois.sharktech.net:4321
+
+OrgAbuseHandle: ABUSE1080-ARIN
+OrgAbuseName:   ABUSE Department
+OrgAbusePhone:  +1-702-425-9980 
+OrgAbuseEmail:  abuse@sharktech.net
+OrgAbuseRef:    https://rdap.arin.net/registry/entity/ABUSE1080-ARIN
+
+OrgNOCHandle: NOC2002-ARIN
+OrgNOCName:   Network Operations Center
+OrgNOCPhone:  +1-702-425-9980 
+OrgNOCEmail:  support@sharktech.net
+OrgNOCRef:    https://rdap.arin.net/registry/entity/NOC2002-ARIN
+
+OrgTechHandle: NOC2002-ARIN
+OrgTechName:   Network Operations Center
+OrgTechPhone:  +1-702-425-9980 
+OrgTechEmail:  support@sharktech.net
+OrgTechRef:    https://rdap.arin.net/registry/entity/NOC2002-ARIN
+
+# end
+
+
+# start
+
+NetRange:       208.98.32.0 - 208.98.63.255
+CIDR:           208.98.32.0/19
+NetName:        SHARKTECH-LAS
+NetHandle:      NET-208-98-32-0-1
+Parent:         SHARKTECH-INC (NET-208-98-0-0-1)
+NetType:        Reallocated
+OriginAS:       
+Organization:   Sharktech (SHARK-7)
+RegDate:        2025-12-16
+Updated:        2025-12-16
+Comment:        FOR ABUSE RELATED CONTACT ABUSE AT SHARKTECH.NET
+Ref:            https://rdap.arin.net/registry/ip/208.98.32.0
+
+
+
+OrgName:        Sharktech
+OrgId:          SHARK-7
+Address:        8560 S. Eastern Ave Suite 210
+City:           Las Vegas
+StateProv:      NV
+PostalCode:     89120
+Country:        US
+RegDate:        2012-01-20
+Updated:        2024-11-25
+Comment:        FOR ABUSE RELATED QUESTIONS PLEASE EMAIL ABUSE AT SHARKTECH.NET
+Ref:            https://rdap.arin.net/registry/entity/SHARK-7
+
+ReferralServer:  rwhois://rwhois.sharktech.net:4321
+
+OrgAbuseHandle: ABUSE1080-ARIN
+OrgAbuseName:   ABUSE Department
+OrgAbusePhone:  +1-702-425-9980 
+OrgAbuseEmail:  abuse@sharktech.net
+OrgAbuseRef:    https://rdap.arin.net/registry/entity/ABUSE1080-ARIN
+
+OrgNOCHandle: NOC2002-ARIN
+OrgNOCName:   Network Operations Center
+OrgNOCPhone:  +1-702-425-9980 
+OrgNOCEmail:  support@sharktech.net
+OrgNOCRef:    https://rdap.arin.net/registry/entity/NOC2002-ARIN
+
+OrgTechHandle: NOC2002-ARIN
+OrgTechName:   Network Operations Center
+OrgTechPhone:  +1-702-425-9980 
+OrgTechEmail:  support@sharktech.net
+OrgTechRef:    https://rdap.arin.net/registry/entity/NOC2002-ARIN
+
+# end
+
+
+
+#
+# ARIN WHOIS data and services are subject to the Terms of Use
+# available at: https://www.arin.net/resources/registry/whois/tou/
+#
+# If you see inaccuracies in the results, please report at
+# https://www.arin.net/resources/registry/whois/inaccuracy_reporting/
+#
+# Copyright 1997-2026, American Registry for Internet Numbers, Ltd.
+#
+
+
+
+Found a referral to rwhois.sharktech.net:4321.
+
+%rwhois V-1.5:003eff:00 rwhois.sharktech.net (by Network Solutions, Inc. V-1.5.9.6)
+%error 230 No Objects Found","SUCCESS"
+"125.5.87.69","% [whois.apnic.net]
+% Whois data copyright terms    http://www.apnic.net/db/dbcopyright.html
+
+% Information related to '125.5.87.0 - 125.5.87.255'
+
+% Abuse contact for '125.5.87.0 - 125.5.87.255' is 'abuse@vitrodc.com'
+
+inetnum:        125.5.87.0 - 125.5.87.255
+netname:        Smart-IT
+descr:          Smart IT
+country:        PH
+admin-c:        MC1975-AP
+tech-c:         MC1975-AP
+abuse-c:        AE135-AP
+status:         ASSIGNED NON-PORTABLE
+mnt-by:         MAINT-PH-EPLDT
+mnt-irt:        IRT-EPLDT-PH
+last-modified:  2021-06-30T02:50:38Z
+source:         APNIC
+
+irt:            IRT-EPLDT-PH
+address:        PLDT Building , Pasig City
+e-mail:         nim@vitrodc.com
+abuse-mailbox:  abuse@vitrodc.com
+admin-c:        RM52-AP
+tech-c:         PR143-AP
+auth:           # Filtered
+remarks:        nim@vitrodc.com was validated on 2026-08-11
+remarks:        abuse@vitrodc.com was validated on 2026-11-09
+mnt-by:         MAINT-PH-EPLDT
+last-modified:  2026-11-09T02:05:35Z
+source:         APNIC
+
+role:           ABUSE EPLDTPH
+country:        ZZ
+address:        PLDT Building , Pasig City
+phone:          +000000000
+e-mail:         nim@vitrodc.com
+admin-c:        RM52-AP
+tech-c:         PR143-AP
+nic-hdl:        AE135-AP
+remarks:        Generated from irt object IRT-EPLDT-PH
+remarks:        nim@vitrodc.com was validated on 2026-08-11
+remarks:        abuse@vitrodc.com was validated on 2026-11-09
+abuse-mailbox:  abuse@vitrodc.com
+mnt-by:         APNIC-ABUSE
+last-modified:  2026-11-09T02:07:05Z
+source:         APNIC
+
+person:         Marvin Cabatana
+address:        6799 Ayala Avenue, Makati City, Metro Manila
+country:        PH
+phone:          +639189493959
+e-mail:         MCCabatana@smart.com.ph
+nic-hdl:        MC1975-AP
+mnt-by:         MAINT-PH-EPLDT
+last-modified:  2019-09-30T09:31:11Z
+source:         APNIC
+
+% Information related to '125.5.87.0/24AS7629'
+
+route:          125.5.87.0/24
+origin:         AS7629
+descr:          ePLDT Inc.
+                5F L. V Locsin Bldg.  Ayala Avenue
+                corner Makati Avenue
+mnt-by:         MAINT-PH-EPLDT
+last-modified:  2019-09-30T09:22:25Z
+source:         APNIC
+
+% This query was served by the APNIC Whois Service version 1.88.53 (WHOIS-JP1)","SUCCESS"
+"121.1.3.214","% [whois.apnic.net]
+% Whois data copyright terms    http://www.apnic.net/db/dbcopyright.html
+
+% Information related to '121.1.0.0 - 121.1.63.255'
+
+% Abuse contact for '121.1.0.0 - 121.1.63.255' is 'allsmarttscipbb@smart.com.ph'
+
+inetnum:        121.1.0.0 - 121.1.63.255
+netname:        SMARTBRO-PH
+descr:          Smart Broadband Incorporated
+descr:          Wireless Broadband Access
+descr:          Ayala Avenue, Makati City
+country:        PH
+org:            ORG-SBI2-AP
+admin-c:        SBT16-AP
+tech-c:         SBT16-AP
+abuse-c:        AS2810-AP
+status:         ALLOCATED PORTABLE
+remarks:        --------------------------------------------------------
+remarks:        To report network abuse, please contact mnt-irt
+remarks:        For troubleshooting, please contact tech-c and admin-c
+remarks:        Report invalid contact via www.apnic.net/invalidcontact
+remarks:        --------------------------------------------------------
+mnt-by:         APNIC-HM
+mnt-lower:      MAINT-PH-SMARTBRO
+mnt-routes:     MAINT-PH-SMARTBRO
+mnt-irt:        IRT-SMARTBRO-PH
+last-modified:  2020-10-20T01:09:33Z
+source:         APNIC
+
+irt:            IRT-SMARTBRO-PH
+address:        Smart Tower
+address:        6799 Ayala Avenue Makati City
+address:        1226 Philippines
+e-mail:         allsmarttscipbb@smart.com.ph
+abuse-mailbox:  allsmarttscipbb@smart.com.ph
+admin-c:        SBT16-AP
+tech-c:         SBT16-AP
+auth:           # Filtered
+remarks:        allsmarttscipbb@smart.com.ph was validated on 2026-08-06
+mnt-by:         MAINT-PH-SMARTBRO
+last-modified:  2026-08-06T07:00:36Z
+source:         APNIC
+
+organisation:   ORG-SBI2-AP
+org-name:       Smart Broadband, Inc.
+org-type:       LIR
+country:        PH
+address:        SMART LEC Bldg., UPS5 Subd.,
+address:        Filipinas Ave., Sucat Road,
+phone:          +632-541-5772
+fax-no:         +632-541-5530
+e-mail:         ccabecina@pldt.com.ph
+mnt-ref:        APNIC-HM
+mnt-by:         APNIC-HM
+last-modified:  2023-09-05T02:14:48Z
+source:         APNIC
+
+role:           ABUSE SMARTBROPH
+country:        ZZ
+address:        Smart Tower
+address:        6799 Ayala Avenue Makati City
+address:        1226 Philippines
+phone:          +000000000
+e-mail:         allsmarttscipbb@smart.com.ph
+admin-c:        SBT16-AP
+tech-c:         SBT16-AP
+nic-hdl:        AS2810-AP
+remarks:        Generated from irt object IRT-SMARTBRO-PH
+remarks:        allsmarttscipbb@smart.com.ph was validated on 2026-08-06
+abuse-mailbox:  allsmarttscipbb@smart.com.ph
+mnt-by:         APNIC-ABUSE
+last-modified:  2026-08-06T07:00:44Z
+source:         APNIC
+
+role:           Smart Broadband Team
+address:        Smart Tower
+address:        6799 Ayala Avenue Makati City
+address:        1226 Philippines
+country:        PH
+phone:          +632-511-6354
+fax-no:         +632-511-2610
+e-mail:         raclaron@smart.com.ph
+admin-c:        RC668-AP
+tech-c:         RC668-AP
+nic-hdl:        SBT16-AP
+notify:         raclaron@smart.com.ph
+abuse-mailbox:  insirt@smart.com.ph
+mnt-by:         MAINT-PH-SMARTBRO
+last-modified:  2016-10-06T03:55:49Z
+source:         APNIC
+
+% This query was served by the APNIC Whois Service version 1.88.53 (WHOIS-SG1)","SUCCESS"
+"125.5.124.104","% [whois.apnic.net]
+% Whois data copyright terms    http://www.apnic.net/db/dbcopyright.html
+
+% Information related to '125.5.124.96 - 125.5.124.127'
+
+% Abuse contact for '125.5.124.96 - 125.5.124.127' is 'abuse@vitrodc.com'
+
+inetnum:        125.5.124.96 - 125.5.124.127
+netname:        WOLFACMVAS-PH
+descr:          Wolfac
+descr:          10F PLDt Tower Ayala Ave Makati N/A
+country:        PH
+admin-c:        CA180-AP
+tech-c:         CA180-AP
+abuse-c:        AE135-AP
+status:         ASSIGNED NON-PORTABLE
+mnt-by:         MAINT-PH-EPLDT
+mnt-irt:        IRT-EPLDT-PH
+last-modified:  2021-06-30T02:46:48Z
+source:         APNIC
+
+irt:            IRT-EPLDT-PH
+address:        PLDT Building , Pasig City
+e-mail:         nim@vitrodc.com
+abuse-mailbox:  abuse@vitrodc.com
+admin-c:        RM52-AP
+tech-c:         PR143-AP
+auth:           # Filtered
+remarks:        nim@vitrodc.com was validated on 2026-08-11
+remarks:        abuse@vitrodc.com was validated on 2026-11-09
+mnt-by:         MAINT-PH-EPLDT
+last-modified:  2026-11-09T02:05:35Z
+source:         APNIC
+
+role:           ABUSE EPLDTPH
+country:        ZZ
+address:        PLDT Building , Pasig City
+phone:          +000000000
+e-mail:         nim@vitrodc.com
+admin-c:        RM52-AP
+tech-c:         PR143-AP
+nic-hdl:        AE135-AP
+remarks:        Generated from irt object IRT-EPLDT-PH
+remarks:        nim@vitrodc.com was validated on 2026-08-11
+remarks:        abuse@vitrodc.com was validated on 2026-11-09
+abuse-mailbox:  abuse@vitrodc.com
+mnt-by:         APNIC-ABUSE
+last-modified:  2026-11-09T02:07:05Z
+source:         APNIC
+
+person:         Chino Andaya
+nic-hdl:        CA180-AP
+e-mail:         chino@wolfpac.net
+address:        10F PLDt Tower Ayala Ave Makati N/A
+phone:          +63-2-899-8477
+country:        PH
+mnt-by:         MAINT-PH-EPLDT
+last-modified:  2011-10-03T09:27:00Z
+source:         APNIC
+
+% Information related to '125.5.124.0/22AS7629'
+
+route:          125.5.124.0/22
+origin:         AS7629
+descr:          VITRO Inc.
+                5F L. V Locsin Bldg.  Ayala Avenue
+                corner Makati Avenue
+mnt-by:         MAINT-PH-EPLDT
+last-modified:  2026-03-23T15:18:40Z
+source:         APNIC
+
+% This query was served by the APNIC Whois Service version 1.88.53 (WHOIS-JP1)","SUCCESS"
+"192.185.41.225","
+#
+# ARIN WHOIS data and services are subject to the Terms of Use
+# available at: https://www.arin.net/resources/registry/whois/tou/
+#
+# If you see inaccuracies in the results, please report at
+# https://www.arin.net/resources/registry/whois/inaccuracy_reporting/
+#
+# Copyright 1997-2026, American Registry for Internet Numbers, Ltd.
+#
+
+
+NetRange:       192.185.0.0 - 192.185.255.255
+CIDR:           192.185.0.0/16
+NetName:        HGBLOCK-10
+NetHandle:      NET-192-185-0-0-1
+Parent:         NET192 (NET-192-0-0-0-0)
+NetType:        Direct Allocation
+OriginAS:       
+Organization:   HostGator.com LLC (BO)
+RegDate:        2013-07-22
+Updated:        2026-09-25
+Comment:        https://geofeed.newfold.com/geolocation.txt
+Comment:        OCITOKEN::192.185.0.0/23:34ad970487c38f8e9c64a369f836c5ae9908609e284d4c732d33a530872c66fb
+Comment:        OCITOKEN::192.185.132.0/23:ca131a2ae19cf13c3be842e8f84d37906eda136c7b7a57ba7b42c31aa14b8dfc
+Comment:        OCITOKEN::192.185.136.0/21:23ef392b6cfb5623a779acf62ca08be1ef1c55a9db5791dfb59f55c8595f4891
+Comment:        OCITOKEN::192.185.144.0/20:0e0f29b4786696a87840e595ae1ea393197df8c00fa6ca9a793dae7c243f6244
+Comment:        OCITOKEN::192.185.160.0/20:42e6945b7718ad3efc96b85191b03aa8cb3f483c887b9178e0b3b2e5ed5c5efe
+Comment:        OCITOKEN::192.185.178.0/23:1f4dc5c2c9e685530b6fb4a127752110375d6200639c2a4a06bd82859cdfe142
+Comment:        OCITOKEN::192.185.180.0/22:494e72da9a567eff52f1fa2f2bafc93d6cab688be089e71298067adcd13e9194
+Comment:        OCITOKEN::192.185.184.0/21:64c8250ece7996d3909c0a1c56b880ced3931bef15a3c37b4c842c8a0711ed3a
+Comment:        OCITOKEN::192.185.192.0/21:693fcc971bc8c543e0219f4f7e6ebe4fcf520b6c78dfea06b5f2bb9a9dbd806b
+Comment:        OCITOKEN::192.185.202.0/23:979042f83a9a131372d109cc247d43bdd9f65372c190c855cb343d7e5d2e8d34
+Comment:        OCITOKEN::192.185.82.0/23:ab7f7227a6c7d5e3720ae1e4e24146332747069dbc44aa912f4b6b56a6ddb675
+Comment:        OCITOKEN::192.185.96.0/19:2055c5c85a168543214ceb25ac6426290618d2004891402dbddfa01b6562c340
+Comment:        OCITOKEN::192.185.2.0/23:1bf1002b142d92a2b6073af1f02d460b70d86d0c251b1e9e750606a29df40b42
+Comment:        OCITOKEN::192.185.24.0/21:e13defcb3dbc6e54599f256c7269243becd0e2bd68a5b7b5846989e4d55353ba
+Comment:        OCITOKEN::192.185.72.0/21:17fb746a2b57f0fdd0b16e5cfe4336afd3f4db73c2af3df1dbd00ae4a9b306ea
+Comment:        OCITOKEN::192.185.80.0/23:2b8b714d907ed86476ba55aca30ed3205c870c997e6750921adfe96a27cf1ea0
+Comment:        OCITOKEN::192.185.84.0/22:00fbb943528a13e9af346a2cf60da502a9051cbdc07b7cd0a4298b5814c7a196
+Comment:        OCITOKEN::192.185.88.0/21:0b0eb599f9dfd169c97af4948f75e0ef817cbeb48a18502117912ce6bdeb1c02
+Comment:        OCITOKEN::192.185.12.0/22:84f411f8ee437187bae3eda2bbae88f405646b6a91784cf0d5a7a7a26a7f68fc
+Comment:        OCITOKEN::192.185.56.0/23:28c47a22be6777c3179b1474da8adbbfe04c8902a82e4d37e30ddcc3cfe53041
+Comment:        OCITOKEN::192.185.224.0/20:ad46684f91821466f6e175419492bd644e89b8854145590e24fde8d764991c3a
+Comment:        OCITOKEN::192.185.240.0/21:ae9cf4553ccd574e2052f29e1c035760bd5a189ea3cb44e530698b6bd0602bab
+Comment:        OCITOKEN::192.185.4.0/23:048c0489ae7ef1d0bfc2989de5065e5a164ee572cdad6affe44deb62cf54c879
+Comment:        OCITOKEN::192.185.16.0/21:e4322c01d45f23e625b69ddeb190a56f582e13ca0abe49bc0d8f08a4506e13aa
+Comment:        OCITOKEN::192.185.32.0/20:3fb1bee97f89177693a476646371f52a092ac53815cc9d4fe8d56818abdea77e
+Comment:        OCITOKEN::192.185.48.0/21:a5dcfbe5f16ac81267279055918b5ebf923cd6beefa0916f018c5cdf18744462
+Comment:        OCITOKEN::192.185.58.0/23:f8d51cbc0f31f80bb39604309f80988a9baab4b84f4cdbc80a1fc9a0ba19e4ec
+Comment:        OCITOKEN::192.185.60.0/22:2185ea37337d27a11e01e5a2406a9965969a3a92810142baa86296531eab23e5
+Comment:        OCITOKEN::192.185.64.0/21:486ffffb1c4254d6ed29ee1a20cadf9eb79c3128555e53b3ec19bafb3749adc3
+Comment:        OCITOKEN::192.185.130.0/23:1e0f7238dab18ede3acea2594d5380c493acfcde4ca74b13704241e9b55d237f
+Comment:        OCITOKEN::192.185.176.0/23:523495e78d8891d7b4d55beef8371585409136c87257754592748f799a2e4db3
+Comment:        OCITOKEN::192.185.208.0/21:672523295f0a3f8978fa9656176f15850facdd0099d1e7ce2493824eca11b2b2
+Comment:        OCITOKEN::192.185.216.0/21:e68ff33d8cec1b2454e4ff306420c48cb60adb5311bba0d465b2b3653cf6027d
+Comment:        OCITOKEN::192.185.206.0/23:022954e53a589009279b223c1fbabf9211df5cb8bf8aef1676b1d3d3d7ac2234
+Comment:        OCITOKEN::192.185.134.0/23:c5fae37315a74d626c6643f87608641bf84ffae03f0f3fbeee421826dd73f1a5
+Comment:        OCITOKEN::192.185.128.0/23:5989b1892a0b9a74dcf75b7802559da02814da079f5b86e102f9fbad50253633
+Comment:        OCITOKEN::192.185.6.0/23:0cc054be6fbd193112703fe4d6577383a0d5f27946b635221654263f3c94977c
+Comment:        OCITOKEN::192.185.10.0/23:5e9de3dc2998bc49ea0765b1f801ff23133ad9a0adaba6f64565fa1f37cc13a3
+Comment:        OCITOKEN::192.185.204.0/23:487a61e109c2d40fd4a5f1b4cbbb2d1b869f24488079f51bb7f7659ec2c6c011
+Ref:            https://rdap.arin.net/registry/ip/192.185.0.0
+
+
+OrgName:        HostGator.com LLC
+OrgId:          BO
+Address:        5335 Gate Pkwy
+City:           Jacksonville
+StateProv:      FL
+PostalCode:     32256
+Country:        US
+RegDate:        2011-02-16
+Updated:        2025-07-23
+Ref:            https://rdap.arin.net/registry/entity/BO
+
+ReferralServer:  rwhois://rwhois.websitewelcome.com:4321
+
+OrgTechHandle: ENO74-ARIN
+OrgTechName:   EIG Network Operations
+OrgTechPhone:  +1-877-659-6181 
+OrgTechEmail:  eig-noc@endurance.com
+OrgTechRef:    https://rdap.arin.net/registry/entity/ENO74-ARIN
+
+OrgNOCHandle: ENO74-ARIN
+OrgNOCName:   EIG Network Operations
+OrgNOCPhone:  +1-877-659-6181 
+OrgNOCEmail:  eig-noc@endurance.com
+OrgNOCRef:    https://rdap.arin.net/registry/entity/ENO74-ARIN
+
+OrgAbuseHandle: ABUSE9370-ARIN
+OrgAbuseName:   Abuse Mitigation
+OrgAbusePhone:  +1-904-680-6600 
+OrgAbuseEmail:  IARPOC@Newfold.com
+OrgAbuseRef:    https://rdap.arin.net/registry/entity/ABUSE9370-ARIN
+
+
+#
+# ARIN WHOIS data and services are subject to the Terms of Use
+# available at: https://www.arin.net/resources/registry/whois/tou/
+#
+# If you see inaccuracies in the results, please report at
+# https://www.arin.net/resources/registry/whois/inaccuracy_reporting/
+#
+# Copyright 1997-2026, American Registry for Internet Numbers, Ltd.
+#
+
+
+
+Found a referral to rwhois.websitewelcome.com:4321.
+
+%rwhois V-1.5:003eff:00 rwhois.websitewelcome.com (by Network Solutions, Inc. V-1.5.9.5)
+%referral rwhois://root.rwhois.net:4321/auth-area=.
+%ok","SUCCESS"
+"184.168.100.43","
+#
+# ARIN WHOIS data and services are subject to the Terms of Use
+# available at: https://www.arin.net/resources/registry/whois/tou/
+#
+# If you see inaccuracies in the results, please report at
+# https://www.arin.net/resources/registry/whois/inaccuracy_reporting/
+#
+# Copyright 1997-2026, American Registry for Internet Numbers, Ltd.
+#
+
+
+NetRange:       184.168.0.0 - 184.168.255.255
+CIDR:           184.168.0.0/16
+NetName:        GO-DADDY-COM-LLC
+NetHandle:      NET-184-168-0-0-1
+Parent:         NET184 (NET-184-0-0-0-0)
+NetType:        Direct Allocation
+OriginAS:       
+Organization:   GoDaddy.com, LLC (GODAD)
+RegDate:        2010-09-21
+Updated:        2014-02-25
+Comment:        Please send abuse complaints to abuse@godaddy.com
+Ref:            https://rdap.arin.net/registry/ip/184.168.0.0
+
+
+
+OrgName:        GoDaddy.com, LLC
+OrgId:          GODAD
+Address:        2155 E GoDaddy Way
+City:           Tempe
+StateProv:      AZ
+PostalCode:     85284
+Country:        US
+RegDate:        2007-06-01
+Updated:        2024-11-25
+Comment:        Please send abuse complaints to abuse@godaddy.com
+Ref:            https://rdap.arin.net/registry/entity/GODAD
+
+
+OrgNOCHandle: NOC124-ARIN
+OrgNOCName:   Network Operations Center
+OrgNOCPhone:  +1-480-505-8809 
+OrgNOCEmail:  noc@godaddy.com
+OrgNOCRef:    https://rdap.arin.net/registry/entity/NOC124-ARIN
+
+OrgTechHandle: NOC124-ARIN
+OrgTechName:   Network Operations Center
+OrgTechPhone:  +1-480-505-8809 
+OrgTechEmail:  noc@godaddy.com
+OrgTechRef:    https://rdap.arin.net/registry/entity/NOC124-ARIN
+
+OrgAbuseHandle: ABUSE51-ARIN
+OrgAbuseName:   Abuse Department
+OrgAbusePhone:  +1-480-624-2505 
+OrgAbuseEmail:  abuse@godaddy.com
+OrgAbuseRef:    https://rdap.arin.net/registry/entity/ABUSE51-ARIN
+
+RAbuseHandle: ABUSE51-ARIN
+RAbuseName:   Abuse Department
+RAbusePhone:  +1-480-624-2505 
+RAbuseEmail:  abuse@godaddy.com
+RAbuseRef:    https://rdap.arin.net/registry/entity/ABUSE51-ARIN
+
+RNOCHandle: NOC124-ARIN
+RNOCName:   Network Operations Center
+RNOCPhone:  +1-480-505-8809 
+RNOCEmail:  noc@godaddy.com
+RNOCRef:    https://rdap.arin.net/registry/entity/NOC124-ARIN
+
+RTechHandle: NOC124-ARIN
+RTechName:   Network Operations Center
+RTechPhone:  +1-480-505-8809 
+RTechEmail:  noc@godaddy.com
+RTechRef:    https://rdap.arin.net/registry/entity/NOC124-ARIN
+
+
+#
+# ARIN WHOIS data and services are subject to the Terms of Use
+# available at: https://www.arin.net/resources/registry/whois/tou/
+#
+# If you see inaccuracies in the results, please report at
+# https://www.arin.net/resources/registry/whois/inaccuracy_reporting/
+#
+# Copyright 1997-2026, American Registry for Internet Numbers, Ltd.
+#","SUCCESS"
+"210.14.4.26","% [whois.apnic.net]
+% Whois data copyright terms    http://www.apnic.net/db/dbcopyright.html
+
+% Information related to '210.14.4.0 - 210.14.4.255'
+
+% Abuse contact for '210.14.4.0 - 210.14.4.255' is 'abuse@pldt.com.ph'
+
+inetnum:        210.14.4.0 - 210.14.4.255
+netname:        I-GATE
+descr:          PLDT IS Network
+descr:          This space has been assigned as STATIC
+country:        PH
+admin-c:        NOC36-AP
+tech-c:         NOC36-AP
+abuse-c:        AP713-AP
+status:         ASSIGNED NON-PORTABLE
+remarks:        assigned 20080904
+mnt-by:         PHIX-NOC-AP
+mnt-irt:        IRT-PLDT-PH
+last-modified:  2023-07-27T01:56:10Z
+source:         APNIC
+
+irt:            IRT-PLDT-PH
+address:        Philippine Long Distance Telephone Company
+address:        G/F PLDT Smart Integrated Center (IOC)
+address:        Nicanor Garcia St, Makati City
+address:        Philippines
+e-mail:         abuse@pldt.com.ph
+abuse-mailbox:  abuse@pldt.com.ph
+admin-c:        NOC36-AP
+tech-c:         NOC36-AP
+auth:           # Filtered
+remarks:        abuse@pldt.com.ph was validated on 2026-08-27
+mnt-by:         PHIX-NOC-AP
+last-modified:  2026-08-27T01:36:50Z
+source:         APNIC
+
+role:           ABUSE PLDTPH
+country:        ZZ
+address:        Philippine Long Distance Telephone Company
+address:        G/F PLDT Smart Integrated Center (IOC)
+address:        Nicanor Garcia St, Makati City
+address:        Philippines
+phone:          +000000000
+e-mail:         abuse@pldt.com.ph
+admin-c:        NOC36-AP
+tech-c:         NOC36-AP
+nic-hdl:        AP713-AP
+remarks:        Generated from irt object IRT-PLDT-PH
+remarks:        abuse@pldt.com.ph was validated on 2026-08-27
+abuse-mailbox:  abuse@pldt.com.ph
+mnt-by:         APNIC-ABUSE
+last-modified:  2026-08-27T01:37:10Z
+source:         APNIC
+
+person:         PLDT APNIC NOC
+nic-hdl:        NOC36-AP
+e-mail:         Noc_pldt@pldt.com.ph
+address:        TNFM-PLDT, G/F PLDT-Smart IOC, Nicanor Garcia St, Makati City, MM, Philippnes
+phone:          +632-584-0201
+country:        PH
+mnt-by:         PHIX-NOC-AP
+last-modified:  2026-04-06T02:57:21Z
+remarks:        remarks: assigned 20170201
+source:         APNIC
+
+% This query was served by the APNIC Whois Service version 1.88.53 (WHOIS-JP1)","SUCCESS"
+"58.71.1.35","% [whois.apnic.net]
+% Whois data copyright terms    http://www.apnic.net/db/dbcopyright.html
+
+% Information related to '58.71.0.0 - 58.71.3.255'
+
+% Abuse contact for '58.71.0.0 - 58.71.3.255' is 'abuse@pldt.com.ph'
+
+inetnum:        58.71.0.0 - 58.71.3.255
+netname:        NETWORK
+descr:          PLDT_NETWORK_USE
+descr:          This space has been assigned as STATIC
+country:        PH
+admin-c:        NOC36-AP
+tech-c:         NOC36-AP
+abuse-c:        AP713-AP
+status:         ASSIGNED NON-PORTABLE
+mnt-by:         PHIX-NOC-AP
+mnt-irt:        IRT-PLDT-PH
+last-modified:  2026-08-18T16:34:48Z
+source:         APNIC
+
+irt:            IRT-PLDT-PH
+address:        Philippine Long Distance Telephone Company
+address:        G/F PLDT Smart Integrated Center (IOC)
+address:        Nicanor Garcia St, Makati City
+address:        Philippines
+e-mail:         abuse@pldt.com.ph
+abuse-mailbox:  abuse@pldt.com.ph
+admin-c:        NOC36-AP
+tech-c:         NOC36-AP
+auth:           # Filtered
+remarks:        abuse@pldt.com.ph was validated on 2026-08-27
+mnt-by:         PHIX-NOC-AP
+last-modified:  2026-08-27T01:36:50Z
+source:         APNIC
+
+role:           ABUSE PLDTPH
+country:        ZZ
+address:        Philippine Long Distance Telephone Company
+address:        G/F PLDT Smart Integrated Center (IOC)
+address:        Nicanor Garcia St, Makati City
+address:        Philippines
+phone:          +000000000
+e-mail:         abuse@pldt.com.ph
+admin-c:        NOC36-AP
+tech-c:         NOC36-AP
+nic-hdl:        AP713-AP
+remarks:        Generated from irt object IRT-PLDT-PH
+remarks:        abuse@pldt.com.ph was validated on 2026-08-27
+abuse-mailbox:  abuse@pldt.com.ph
+mnt-by:         APNIC-ABUSE
+last-modified:  2026-08-27T01:37:10Z
+source:         APNIC
+
+person:         PLDT APNIC NOC
+nic-hdl:        NOC36-AP
+e-mail:         Noc_pldt@pldt.com.ph
+address:        TNFM-PLDT, G/F PLDT-Smart IOC, Nicanor Garcia St, Makati City, MM, Philippnes
+phone:          +632-584-0201
+country:        PH
+mnt-by:         PHIX-NOC-AP
+last-modified:  2026-04-06T02:57:21Z
+remarks:        remarks: assigned 20170201
+source:         APNIC
+
+% This query was served by the APNIC Whois Service version 1.88.53 (WHOIS-SG1)","SUCCESS"
+"208.91.197.27","
+#
+# ARIN WHOIS data and services are subject to the Terms of Use
+# available at: https://www.arin.net/resources/registry/whois/tou/
+#
+# If you see inaccuracies in the results, please report at
+# https://www.arin.net/resources/registry/whois/inaccuracy_reporting/
+#
+# Copyright 1997-2026, American Registry for Internet Numbers, Ltd.
+#
+
+
+
+# start
+
+NetRange:       208.91.196.0 - 208.91.197.255
+CIDR:           208.91.196.0/23
+NetName:        CONFLUENCE-NETWORK-INC
+NetHandle:      NET-208-91-196-0-1
+Parent:         NET208 (NET-208-0-0-0-0)
+NetType:        Direct Allocation
+OriginAS:       
+Organization:   Confluence Networks Inc (CN)
+RegDate:        2011-04-15
+Updated:        2015-11-23
+Ref:            https://rdap.arin.net/registry/ip/208.91.196.0
+
+
+OrgName:        Confluence Networks Inc
+OrgId:          CN
+Address:        3rd Floor, J & C Building, P.O. Box 362
+City:           Road Town
+StateProv:      Tortola
+PostalCode:     VG1110
+Country:        VG
+RegDate:        2011-04-07
+Updated:        2024-11-25
+Ref:            https://rdap.arin.net/registry/entity/CN
+
+
+OrgNOCHandle: NOCAD51-ARIN
+OrgNOCName:   NOC Admin
+OrgNOCPhone:  +1-415-358-0891 
+OrgNOCEmail:  noc@confluence-networks.com
+OrgNOCRef:    https://rdap.arin.net/registry/entity/NOCAD51-ARIN
+
+OrgTechHandle: TECHA29-ARIN
+OrgTechName:   Tech Admin
+OrgTechPhone:  +1-415-358-0891 
+OrgTechEmail:  noc@confluence-networks.com
+OrgTechRef:    https://rdap.arin.net/registry/entity/TECHA29-ARIN
+
+OrgAbuseHandle: ABUSE3065-ARIN
+OrgAbuseName:   Abuse Admin
+OrgAbusePhone:  +1-415-449-4704 
+OrgAbuseEmail:  abuse@confluence-networks.com
+OrgAbuseRef:    https://rdap.arin.net/registry/entity/ABUSE3065-ARIN
+
+# end
+
+
+# start
+
+NetRange:       208.91.197.27 - 208.91.197.27
+CIDR:           208.91.197.27/32
+NetName:        NETSOL
+NetHandle:      NET-208-91-197-27-1
+Parent:         CONFLUENCE-NETWORK-INC (NET-208-91-196-0-1)
+NetType:        Reassigned
+OriginAS:       
+Customer:       Network Solutions, LLC (C05642671)
+RegDate:        2015-03-07
+Updated:        2015-03-07
+Comment:        For any abuse complaints, please send an email to
+Comment:        Nocsupport@networksolutions.com OR call at +1-703-668-4900
+Ref:            https://rdap.arin.net/registry/ip/208.91.197.27
+
+
+CustName:       Network Solutions, LLC
+Address:        12808 Gran Bay Parkway West
+City:           San Jacksonville
+StateProv:      FL
+PostalCode:     32258
+Country:        US
+RegDate:        2015-03-07
+Updated:        2015-03-07
+Ref:            https://rdap.arin.net/registry/entity/C05642671
+
+OrgNOCHandle: NOCAD51-ARIN
+OrgNOCName:   NOC Admin
+OrgNOCPhone:  +1-415-358-0891 
+OrgNOCEmail:  noc@confluence-networks.com
+OrgNOCRef:    https://rdap.arin.net/registry/entity/NOCAD51-ARIN
+
+OrgTechHandle: TECHA29-ARIN
+OrgTechName:   Tech Admin
+OrgTechPhone:  +1-415-358-0891 
+OrgTechEmail:  noc@confluence-networks.com
+OrgTechRef:    https://rdap.arin.net/registry/entity/TECHA29-ARIN
+
+OrgAbuseHandle: ABUSE3065-ARIN
+OrgAbuseName:   Abuse Admin
+OrgAbusePhone:  +1-415-449-4704 
+OrgAbuseEmail:  abuse@confluence-networks.com
+OrgAbuseRef:    https://rdap.arin.net/registry/entity/ABUSE3065-ARIN
+
+# end
+
+
+
+#
+# ARIN WHOIS data and services are subject to the Terms of Use
+# available at: https://www.arin.net/resources/registry/whois/tou/
+#
+# If you see inaccuracies in the results, please report at
+# https://www.arin.net/resources/registry/whois/inaccuracy_reporting/
+#
+# Copyright 1997-2026, American Registry for Internet Numbers, Ltd.
+#","SUCCESS"

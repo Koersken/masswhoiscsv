@@ -1,70 +1,48 @@
 #!/usr/bin/env bash
 
+# MassWhois - CSV Edition
+# Single and Bulk WHOIS Lookup Tool
+# Output Format: CSV
 
-# Banner Design.
-
-function banner() {
-    echo -e  " ##::::'##::::'###:::::'######:::'######::'##:::::'##:'##::::'##::'#######::'####::'######::"
-    echo -e " ###::'###:::'## ##:::'##... ##:'##... ##: ##:'##: ##: ##:::: ##:'##.... ##:. ##::'##... ##:"
-    echo -e " ####'####::'##:. ##:: ##:::..:: ##:::..:: ##: ##: ##: ##:::: ##: ##:::: ##:: ##:: ##:::..::"
-    echo -e " ## ### ##:'##:::. ##:. ######::. ######:: ##: ##: ##: #########: ##:::: ##:: ##::. ######::"
-    echo -e " ##. #: ##: #########::..... ##::..... ##: ##: ##: ##: ##.... ##: ##:::: ##:: ##:::..... ##:"
-    echo -e " ##:.:: ##: ##.... ##:'##::: ##:'##::: ##: ##: ##: ##: ##:::: ##: ##:::: ##:: ##::'##::: ##:"
-    echo -e " ##:::: ##: ##:::: ##:. ######::. ######::. ###. ###:: ##:::: ##:. #######::'####:. ######::"
-    echo -e "..:::::..::..:::::..:::......::::......::::...::...:::..:::::..:::.......:::....:::......::"
+# Banner
+banner() {
+    echo "========================================"
+    echo "          MASSWHOIS CSV EDITION         "
+    echo "========================================"
+    echo "    Bulk WHOIS Lookup and CSV Export    "
+    echo "========================================"
 }
 
-echo ""
-echo "" 
-
-# Call Banner Function. 
 banner
 
-echo ""
-echo "" 
-
-# Usage Display. 
-function display_help() {
-    
+# Help
+display_help() {
     echo ""
-    echo ""
-    echo " 'masswhois' 'version one' is a Shell based Script tool created by FixitgearwareSecurity which performs 'whois lookup' "
-    echo " for both 'Single/Bulk 'Domain','Subdomain', or 'IP Address' provided by the user of this tool. So what is the goal behind 'MassWhois...?'"
-    echo " the Goal is to aid newbies and security researchers who are yet to get familiar in bypassing CDN Firewall Rules, "
-    echo " identify these 'Domains','Subdomains', or 'IP Addresses',that are not yet behind a 'CDN', which then gives them further edge in exploiting "
-    echo " these findings, using their various scanning tools. Security Researchers who are into network/IP Address hacking will find this tool useful."
-    echo ""
+    echo "MassWhois - CSV Edition"
     echo ""
     echo "Usage:"
+    echo "  $0 [domain_list.txt] [output.csv]"
+    echo "  $0 [domain] [output.csv]"
     echo ""
-    echo "[Options]:"
+    echo "Options:"
+    echo "  --help    Display this help message"
     echo ""
-    echo "  --help     Display the help message."
+    echo "Examples:"
+    echo "  $0 domains.txt results.csv"
+    echo "  $0 example.com results.csv"
+    echo "  $0 8.8.8.8 results.csv"
     echo ""
-    echo "For Batch text-file with domains: 'sudo $0 [domain_list.txt] [output.html]' "
-    echo ""
-    echo "- Example (batch domain list):"
-    echo ""
-    echo "sudo $0 domain_list.txt output.html"
-    echo ""
-    echo "For Single domain Name: 'sudo $0 [domain] [output.html]' "
-    echo ""
-    echo "- Example (single domain name):"
-    echo ""
-    echo "sudo $0 example.com output.html"
     exit 0
-      
-    
 }
 
-# Check if --help option is provided
-if [[ "$1" == "--help" ]]; then
+# Check help
+if [[ "${1:-}" == "--help" ]]; then
     display_help
 fi
 
-# Check if arguments are provided
+# Validate arguments
 if [[ "$#" -ne 2 ]]; then
-    echo "Usage: $0 [domain_list.txt] [output.html] or [domain] [output.html]"
+    echo "Usage: $0 [domain_list.txt|domain] [output.csv]"
     echo "Try '$0 --help' for more information."
     exit 1
 fi
@@ -72,73 +50,170 @@ fi
 input="$1"
 output_file="$2"
 
-# Start HTML document
-echo "<html><head><title>Whois Results</title><style>body{font-family: Arial, sans-serif;} .domain {margin-bottom: 20px;} pre {background: #f4f4f4; padding: 10px; border-radius: 5px;}</style></head><body>" > "$output_file"
-echo "<h1>Whois Results</h1>" >> "$output_file"
+# Check WHOIS installation
+if ! command -v whois >/dev/null 2>&1; then
+    echo "[ERROR] WHOIS is not installed."
+    echo "Install it using:"
+    echo "  sudo apt install whois"
+    exit 1
+fi
 
-# Function to clean domain names
+# Ensure CSV extension
+if [[ "$output_file" != *.csv ]]; then
+    output_file="${output_file}.csv"
+fi
+
+# Prevent overwriting the input file
+if [[ -f "$input" && "$input" -ef "$output_file" ]]; then
+    echo "[ERROR] Input and output files cannot be the same."
+    exit 1
+fi
+
+# Clean domain names
 clean_domain() {
-    echo "$1" | sed -e 's/^https:\/\///' -e 's/^http:\/\///' -e 's/^www\.//'
+    local domain="$1"
+
+    # Remove Windows carriage returns
+    domain="${domain//$'\r'/}"
+
+    # Remove leading and trailing whitespace
+    domain=$(printf '%s' "$domain" | xargs)
+
+    # Remove protocols
+    domain="${domain#https://}"
+    domain="${domain#http://}"
+
+    # Remove www prefix
+    domain="${domain#www.}"
+
+    # Remove URL paths
+    domain="${domain%%/*}"
+
+    # Remove trailing dot
+    domain="${domain%.}"
+
+    printf '%s' "$domain"
 }
 
-# Define patterns to remove from WHOIS results
-patterns_to_remove=(
-    "For more information on Whois status codes, please visit https://icann.org/epp"
-    "date of the domain name registrant's agreement with the sponsoring registrar.  Users may consult the sponsoring registrar's Whois database to view the registrar's reported date of expiration for this registration."
-    "database through the use of electronic processes that are high-volume and automated except as reasonably necessary to register domain names or information purposes only, and to assist persons in obtaining information guarantee its accuracy. By submitting a Whois query, you agree to abide by the following terms of use: You agree that you may use this Data only for lawful purposes and that under no circumstances will you use this Data to: (1) allow, enable, or otherwise support the transmission of mass unsolicited, commercial advertising or solicitations via e-mail, telephone, or facsimile; or (2) enable high volume, automated, electronic processes repackaging, dissemination or other use of this Data is expressly use electronic processes that are automated and high-volume to access or query the Whois database except as reasonably necessary to register to restrict your access to the Whois database in its sole discretion to ensure reserves the right to modify these terms at any time."
-    "The Registry database contains ONLY .COM, .NET, .EDU domains and Registrars. or more information on Whois status codes, please visit https://icann.org/epp"
-    "registrar to be reliable, is provided \"as is\" with no guarantee or warranties regarding its accuracy. This information is provided for the sole purpose of assisting you in obtaining information about domain name registration records. Any use of this data for any other purpose is expressly forbidden without the prior written permission of this registrar. By submitting an inquiry, you agree to these terms and limitations of warranty. In particular, you agree not to use this data to allow, enable, or otherwise support the dissemination or collection of this data, in part or in its entirety, for any purpose, such as transmission by e-mail, telephone, postal mail, facsimile or other means of mass unsolicited, commercial advertising or solicitations of any kind, including spam. You further agree not to use this data to enable high volume, automated or robotic electronic processes designed to collect or compile this data for any purpose, including mining this data for your own personal or commercial purposes. Failure to comply with these terms may result in termination of access to the Whois database. These terms may be subject to modification at any time without notice. date of the domain name registrant's agreement with the sponsoring registrar.  Users may consult the sponsoring registrar's Whois database to view the registrar's reported date of expiration for this registration."
-"database through the use of electronic processes that are high-volume and automated except as reasonably necessary to register domain names or information purposes only, and to assist persons in obtaining information"
-"guarantee its accuracy. By submitting a Whois query, you agree to abide by the following terms of use: You agree that you may use this Data only for lawful purposes and that under no circumstances will you use this Data"
-"to: (1) allow, enable, or otherwise support the transmission of mass unsolicited, commercial advertising or solicitations via e-mail, telephone, or facsimile; or (2) enable high volume, automated, electronic processes"
-"repackaging, dissemination or other use of this Data is expressly use electronic processes that are automated and high-volume to access or query the Whois database except as reasonably necessary to register"
-"to restrict your access to the Whois database in its sole discretion to ensure reserves the right to modify these terms at any time."
-"registrar to be reliable, is provided \"as is\" with no guarantee or warranties regarding its accuracy. This information is provided for the sole purpose of assisting you in obtaining information about domain name registration records. Any use of this data for any other purpose is expressly forbidden without the prior written permission of this registrar. By submitting an inquiry, you agree to these terms and limitations of warranty. In particular, you agree not to use this data to allow, enable, or otherwise support the dissemination or collection of this data, in part or in its entirety, for any purpose, such as transmission by e-mail, telephone, postal mail, facsimile or other means of mass unsolicited, commercial advertising or solicitations of any kind, including spam. You further agree not to use this data to enable high volume, automated or robotic electronic processes designed to collect or compile this data for any purpose, including mining this data for your own personal or commercial purposes. Failure to comply with these terms may result in termination of access to the Whois database. These terms may be subject to modification at any time without notice."
-)
-
-# Function to filter unwanted lines
+# Filter unwanted WHOIS lines
 filter_whois_output() {
     local whois_output="$1"
-    for pattern in "${patterns_to_remove[@]}"; do
-        whois_output=$(echo "$whois_output" | grep -v -F "$pattern")
-    done
-    whois_output=$(echo "$whois_output" | grep -v -E "NOTICE:|TERMS OF USE:|registrar's sponsorship of the domain name registration in the registry is|database through the use of electronic processes that are high-volume and automated|set to expire|VeriSign|submit a Whois query|VeriSign reserves the right")
-    echo "$whois_output"
+
+    printf '%s\n' "$whois_output" | grep -v -i -E \
+        "NOTICE:|TERMS OF USE:|VeriSign|For more information on Whois status codes|registrar's sponsorship of the domain name registration in the registry is|database through the use of electronic processes that are high-volume and automated|submit a Whois query|VeriSign reserves the right|mass unsolicited|high.volume automated|repackaging, dissemination or other use of this Data|restrict your access to the Whois database"
+    
+    return 0
 }
 
-# Check if the input is a file or a single domain
+# Escape values for CSV
+csv_escape() {
+    local value="$1"
+
+    # Escape double quotes
+    value="${value//\"/\"\"}"
+
+    # Enclose field in double quotes
+    printf '"%s"' "$value"
+}
+
+# Write CSV header
+printf 'Domain,WHOIS_Result,Status\n' > "$output_file" || {
+    echo "[ERROR] Cannot write to $output_file"
+    exit 1
+}
+
+# Counters
+total=0
+successful=0
+failed=0
+
+# Process WHOIS lookup
+process_domain() {
+    local domain="$1"
+    local cleaned_domain
+    local raw_output
+    local filtered_output
+    local status
+    local exit_code
+
+    cleaned_domain=$(clean_domain "$domain")
+
+    # Skip empty lines and comments
+    [[ -z "$cleaned_domain" ]] && return
+    [[ "$cleaned_domain" == \#* ]] && return
+
+    ((total+=1))
+
+    echo "[INFO] Processing: $cleaned_domain"
+
+    # Execute WHOIS
+    raw_output=$(whois "$cleaned_domain" 2>&1)
+    exit_code=$?
+
+    # Filter WHOIS response
+    filtered_output=$(filter_whois_output "$raw_output")
+
+    # Determine status
+    if [[ "$exit_code" -ne 0 ]]; then
+        status="FAILED"
+        ((failed+=1))
+
+    elif [[ -z "${filtered_output//[[:space:]]/}" ]]; then
+        status="NO_DATA"
+        ((failed+=1))
+
+    else
+        status="SUCCESS"
+        ((successful+=1))
+    fi
+
+    # Write CSV row
+    {
+        csv_escape "$cleaned_domain"
+        printf ','
+
+        csv_escape "$filtered_output"
+        printf ','
+
+        csv_escape "$status"
+        printf '\n'
+    } >> "$output_file"
+
+    echo "[${status}] $cleaned_domain"
+}
+
+# Determine input type
 if [[ -f "$input" ]]; then
-    # Process each domain in the input file
-    while IFS= read -r domain; do
-        cleaned_domain=$(clean_domain "$domain")
-        if [[ -n "$cleaned_domain" ]]; then
-            echo "<div class=\"domain\"><h2>$cleaned_domain</h2>" >> "$output_file"
-            echo "<pre>" >> "$output_file"
-            # Perform whois and filter out unwanted lines
-            filtered_output=$(filter_whois_output "$(whois "$cleaned_domain")")
-            echo "$filtered_output" >> "$output_file"
-            echo "</pre></div>" >> "$output_file"
-        fi
+
+    echo ""
+    echo "[INFO] Bulk WHOIS lookup started."
+    echo "[INFO] Input file: $input"
+    echo "[INFO] Output file: $output_file"
+    echo ""
+
+    while IFS= read -r domain || [[ -n "$domain" ]]; do
+        process_domain "$domain"
     done < "$input"
+
 else
-    # Process single domain
-    cleaned_domain=$(clean_domain "$input")
-    echo "<div class=\"domain\"><h2>$cleaned_domain</h2>" >> "$output_file"
-    echo "<pre>" >> "$output_file"
-    # Perform whois and filter out unwanted lines
-    filtered_output=$(filter_whois_output "$(whois "$cleaned_domain")")
-    echo "$filtered_output" >> "$output_file"
-    echo "</pre></div>" >> "$output_file"
+
+    echo ""
+    echo "[INFO] Single WHOIS lookup started."
+    echo ""
+
+    process_domain "$input"
+
 fi
 
-# End HTML document
-echo "</body></html>" >> "$output_file"
-
-# Open the output file in the default browser
-if command -v xdg-open &> /dev/null; then
-    xdg-open "$output_file"
-elif command -v open &> /dev/null; then
-    open "$output_file"
-else
-    echo "HTML file created: $output_file"
-fi
+# Summary
+echo ""
+echo "========================================"
+echo "             SCAN SUMMARY               "
+echo "========================================"
+echo "Total Processed : $total"
+echo "Successful      : $successful"
+echo "Failed/No Data  : $failed"
+echo "Output File     : $output_file"
+echo "========================================"
+echo ""
+echo "[DONE] WHOIS results exported to CSV."
